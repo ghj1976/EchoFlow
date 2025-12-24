@@ -1,0 +1,1 @@
+测试link功能的python脚本

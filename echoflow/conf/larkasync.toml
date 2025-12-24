@@ -1,0 +1,38 @@
+# 飞书机器人 helpdesk
+[lark.robot_a]
+AppID     = "cli_a88b45e06afa500e"
+AppSecret = ""
+
+# 飞书机器人 测试helpdesk
+[lark.robot_b]
+AppID     = "cli_a896de1b5734900e"
+AppSecret = ""
+
+# 飞书机器人 测试helpdesk
+[lark.robot_c]
+AppID     = "cli_a9c1fecf0c7a1bef"
+AppSecret = ""
+
+# 可以添加更多飞书机器人配置...
+
+
+# 本机 RAGFlow
+[ragflow.env_a]
+APIKEY     = "ragflow-O7mHl85GmnHQuA-ex_bWRqjNXc68kS3gzmaA4_BcUn8"
+ChatID     = "d408cd16dfe511f0bd023a4d9a7d49d2"
+APIBaseURL = "http://localhost:8081"
+
+# 公司办公环境下的 RAGFlow
+[ragflow.env_b]
+APIKEY     = "ragflow-ZlZDQ5YTMwMmEyNjExZjA5ZjUwMDI0Mm"
+ChatID     = "52060cd42b1d11f0a6ac0242ac110006"
+APIBaseURL = "http://10.32.37.27"
+
+# 可以添加更多 RAGFlow 环境配置...
+
+
+# 全局配置
+[global]
+ActiveLarkRobot     = "robot_c"
+ActiveRAGFlow       = "env_a"
+LogDir              = "./logs"

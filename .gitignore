@@ -1,0 +1,7 @@
+echoflow/echoflow
+echoflow/echoflow.*
+*.log
+*.db
+echoflow/dist
+impactgrader/mcpdemo/mcpdemo
+echoflow/echoflow_v0.*
