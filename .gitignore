@@ -5,3 +5,4 @@ echoflow/echoflow.*
 echoflow/dist
 impactgrader/mcpdemo/mcpdemo
 echoflow/echoflow_v0.*
+echoflow/conf/larkasync2.toml
