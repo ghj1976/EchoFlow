@@ -27,6 +27,18 @@ ghj1976@hotmail.com
 
 
 
+## 本地配置修改
+
+`D:\github\ragflow\docker\.env` 修改
+
+``` yaml
+SVR_WEB_HTTP_PORT=80
+SVR_WEB_HTTP_PORT=8081
+```
+
+
+
+
 ## 常用命令
 重启 
 ``` bash
